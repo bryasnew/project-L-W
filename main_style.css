@@ -1,0 +1,294 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    background: white;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #a00000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 11px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-actions a {
+    font-size: 11px;
+    text-decoration: none;
+    color: #333;
+}
+
+.register {
+    background: #a00000;
+    color: white !important;
+    padding: 10px 18px;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* SWIPER */
+.heroSwiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 6%;
+    overflow: hidden;
+}
+
+/* SLIDE BACKGROUNDS */
+.slide-1 {
+    background: linear-gradient(120deg, #f7c7bf, #f4a9a0);
+}
+
+.slide-2 {
+    background: linear-gradient(120deg, #e9dfd4, #c8b6a4);
+}
+
+.slide-3 {
+    background: linear-gradient(120deg, #d9e4df, #a9c4ba);
+}
+
+.slide-4 {
+    background: linear-gradient(120deg, #d9e4df, #a9c4ba);
+}
+.slide-5 {
+    background: linear-gradient(120deg, #d9e4df, #a9c4ba);
+}
+
+/* TEXT */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: clamp(24px, 3vw, 40px);
+    font-weight: 400;
+    color: #171717;
+    margin-top: 150px;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-style: italic;
+    color: #4d3935;
+    margin-bottom: 30px;
+}
+
+.shop-btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background: #a00000;
+}
+
+/* PRODUCT IMAGE */
+.hero-product {
+    position: absolute;
+    width: 45%;
+    height: 90%;
+    right: 8%;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-product img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.15));
+}
+
+/* AUTHENTIC BADGE */
+.authentic {
+    position: absolute;
+    top: 15%;
+    right: 13%;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.authentic strong {
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.authentic span {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* VERTICAL PAGINATION */
+.heroSwiper .swiper-pagination {
+    position: absolute;
+    right: 20px !important;
+    left: auto !important;
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translateY(-50%);
+    width: auto !important;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.heroSwiper .swiper-pagination-bullet {
+    width: 7px;
+    height: 7px;
+    background: white;
+    opacity: 0.5;
+    margin: 0 !important;
+    transition: 0.3s;
+}
+
+.heroSwiper .swiper-pagination-bullet-active {
+    background: #a00000;
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .swiper-slide {
+        padding: 0 5%;
+        align-items: flex-start;
+    }
+
+    .hero-content {
+        margin-top: 70px;
+        max-width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .hero-product {
+        width: 75%;
+        height: 55%;
+        right: 5%;
+    }
+
+    .authentic {
+        width: 65px;
+        height: 65px;
+        top: 10%;
+        right: 15%;
+    }
+
+    .authentic strong {
+        font-size: 17px;
+    }
+
+    .authentic span {
+        font-size: 7px;
+    }
+
+    .heroSwiper .swiper-pagination {
+        right: 10px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        height: 500px;
+    }
+
+    .hero-content {
+        margin-top: 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 22px;
+    }
+
+    .hero-product {
+        width: 90%;
+        height: 50%;
+        right: 0;
+    }
+}
